@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d1b867dd-ab18-4935-a03e-05b66c2b0429" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="COMPILER_PROCESS_ADDITIONAL_VM_OPTIONS" value="-Dkotlin.compiler.execution.strategy=in-process" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin File" />
+      </list>
+    </option>
+  </component>
+  <component name="KotlinCompilerWorkspaceSettings">
+    <option name="enableDaemon" value="false" />
+  </component>
+  <component name="KubernetesApiProvider">{}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000372805917" />
+      <entry key="S5" value="1.0010680537736296" />
+      <entry key="S10" value="1.032681091989554" />
+      <entry key="S30" value="1.3197168458431994" />
+      <entry key="S60" value="1.5654350942797937" />
+      <entry key="M2" value="1.7519541836307542" />
+      <entry key="M5" value="1.892229445872646" />
+      <entry key="M10" value="1.9445789781022262" />
+      <entry key="M15" value="1.9627026870374786" />
+      <entry key="M30" value="1.9811741369591225" />
+      <entry key="H1" value="1.99054234485918" />
+      <entry key="H2" value="1.9952599383373069" />
+      <entry key="H4" value="1.9976271539695114" />
+      <entry key="D1" value="1.9996041340937714" />
+      <entry key="W1" value="1.9999434381308512" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.9821395952633915" />
+      <entry key="S2" value="0.9955047137062641" />
+      <entry key="S5" value="0.9992530819393437" />
+      <entry key="S10" value="1.0315591613020278" />
+      <entry key="S30" value="1.3186934174281075" />
+      <entry key="S60" value="1.564645133990677" />
+      <entry key="M2" value="1.751453557105907" />
+      <entry key="M5" value="1.891997407016899" />
+      <entry key="M10" value="1.9444570264776604" />
+      <entry key="M15" value="1.9626200167303178" />
+      <entry key="M30" value="1.9811321040448502" />
+      <entry key="H1" value="1.9905211514571373" />
+      <entry key="H2" value="1.9952492970834774" />
+      <entry key="H4" value="1.9976218221646018" />
+      <entry key="D1" value="1.9996032439037328" />
+      <entry key="W1" value="1.999943310922698" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NZPTOMkUHDxGwUXMLl0m56DK1a" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Kotlin.CheckNumberKt.executor": "Run",
+    "Kotlin.Get_minKt.executor": "Run",
+    "Kotlin.MainKt.executor": "Run",
+    "Kotlin.SecondSmallestKt.executor": "Run",
+    "Kotlin.SelectionSortKt.executor": "Run",
+    "Kotlin.SumOfEvenKt.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "D:/kotlin_projects/kotlin_basics/src/Main.kt",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "project.kotlinCompiler"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\kotlin_projects\kotlin_basics\src" />
+    </key>
+    <key name="K2MoveDeclarationsDialog.RECENT_PACKAGE_KEY">
+      <recent name="basics" />
+      <recent name="com.example.basics_kotlin" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Kotlin.SelectionSortKt">
+    <configuration name="CheckNumberKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basics.CheckNumberKt" />
+      <module name="kotlin_basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Get_minKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basics.Get_minKt" />
+      <module name="kotlin_basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SecondSmallestKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basics.SecondSmallestKt" />
+      <module name="kotlin_basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SelectionSortKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basics.SelectionSortKt" />
+      <module name="kotlin_basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SumOfEvenKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basics.SumOfEvenKt" />
+      <module name="kotlin_basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Kotlin.SelectionSortKt" />
+        <item itemvalue="Kotlin.SumOfEvenKt" />
+        <item itemvalue="Kotlin.CheckNumberKt" />
+        <item itemvalue="Kotlin.SecondSmallestKt" />
+        <item itemvalue="Kotlin.Get_minKt" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d1b867dd-ab18-4935-a03e-05b66c2b0429" name="Changes" comment="" />
+      <created>1797451638600</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797451638600</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="kotlin-line">
+          <url>file://$PROJECT_DIR$/src/Main.kt</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="kotlin-function">
+          <url>file://$PROJECT_DIR$/src/basics/get_min.kt</url>
+          <line>1</line>
+          <properties method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
